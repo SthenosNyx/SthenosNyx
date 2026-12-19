@@ -10,7 +10,7 @@
 
 Designing thoughtful interfaces, building useful experiences, and exploring what technology could become.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-171717?style=for-the-badge&logo=vercel&logoColor=white)](https://sthenos-nyx.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-171717?style=for-the-badge&logo=vercel&logoColor=white)](https://snyx.vercel.app)
 [![Instagram](https://img.shields.io/badge/Instagram-171717?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sthenos.nyx)
 [![GitHub](https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SthenosNyx)
 
