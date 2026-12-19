@@ -32,9 +32,7 @@ I enjoy turning ideas into clean, purposeful digital experiences. My interests s
 
 | Project | What it is |
 | :--- | :--- |
-| [**S-NX Education**](https://github.com/SthenosNyx/SNX.Education) | A digital learning experience focused on usable, minimalist academic tools. |
-| [**NYXOS Framework**](https://github.com/SthenosNyx/NYXOS-Framework) | A design exploration for a modern mobile operating-system concept. |
-| [**STNYX Portfolio**](https://github.com/SthenosNyx/STNYX-Portfolio) | A personal hub for portfolio and social links. |
+| No projects yet | And ofc no desc |
 
 ### Things I work with
 
