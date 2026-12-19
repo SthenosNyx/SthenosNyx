@@ -1,7 +1,8 @@
 <!-- GitHub Profile README | SthenosNyx -->
 <div align="center">
 
-# STHENOS NYX
+<img src="./HORIZONTAL.png" width="200">
+<br>
 
 **Iqbal Ghaisan Iskandar**
 
@@ -26,19 +27,14 @@ I enjoy turning ideas into clean, purposeful digital experiences. My interests s
 - **Design:** minimal interfaces, visual identity, and attention to detail.
 - **Development:** responsive websites and interactive web experiences.
 - **Exploration:** education technology, digital products, and operating-system concepts.
-- **Outside the screen:** taekwondo.
-
-### Selected work
-
-| Project | What it is |
-| :--- | :--- |
-| No projects yet | And ofc no desc |
 
 ### Things I work with
 
 ![HTML5](https://img.shields.io/badge/HTML5-171717?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-171717?style=flat-square&logo=css&logoColor=1572B6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=3776AB)
+![REACT](https://img.shields.io/badge/React-171717?style=flat-square&logo=react&logoColor=61DAFB)
 ![Figma](https://img.shields.io/badge/Figma-171717?style=flat-square&logo=figma&logoColor=F24E1E)
 ![GitHub](https://img.shields.io/badge/GitHub-171717?style=flat-square&logo=github&logoColor=white)
 
